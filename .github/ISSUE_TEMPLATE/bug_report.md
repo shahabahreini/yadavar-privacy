@@ -8,7 +8,7 @@ assignees: shahabahreini
 
 ## App Version
 
-Example: 2.3.0
+Example: 3.4.0
 
 ## Platform and OS
 

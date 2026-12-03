@@ -2,6 +2,23 @@
 
 Notable public-support and app-documentation updates for Yadavar.
 
+## 3.4.0 - December 2026
+
+### App
+
+- When you change the default reminder time, Yadavar asks where it applies: events still on the old default, all events, or only new events.
+- Holiday reminders can follow the default time or use their own time, instead of a fixed 09:00.
+- If reminders follow Tehran time and your device is in another time zone, the time picker shows Tehran time next to your device's time.
+- Fixed a reminder firing again after being moved later on the same day, and reminders moved to a time that already passed.
+
+### Public site
+
+- Redesigned website with features, screenshots, platform downloads (including Linux arm64) and an English + Persian (`/fa/`) version.
+- Fixed Linux download links to match the release file names.
+- Search and AI discovery: structured data (JSON-LD), sitemap, robots.txt, `llms.txt`, `llms-full.txt` and markdown versions of each page.
+- Privacy policy now also covers Google sign-in token storage, the local diagnostics log and exact Google scopes.
+- Support page has an expanded FAQ (reminders, Tehran time, moving devices, Android delivery).
+
 ## 3.3.0 - November 2026
 
 ### What's New & Improvements
