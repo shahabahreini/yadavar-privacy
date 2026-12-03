@@ -1,0 +1,387 @@
+# Yadavar (یادآور): Persian (Shamsi) calendar & reminder app
+
+> Yadavar (یادآور) is a free Shamsi (Jalali) calendar and event reminder app for birthdays, anniversaries, Iranian holidays and daily routines. Your events stay on your device. There is no account, no ads and no tracking.
+
+- Canonical page: https://shahabahreini.github.io/yadavar-privacy/
+- Persian page: https://shahabahreini.github.io/yadavar-privacy/fa/
+- Current version: 3.4.0 (2026-12-02)
+- Developer: Shahab Bahreini Jangjoo (shahabahreini@hotmail.com)
+- Price: Free, no ads
+- Platforms: Android, iOS 15+ / iPadOS, macOS (universal), Windows 10/11, Linux (x64 & arm64)
+- App language: Persian (Farsi), right-to-left
+- Category: Productivity / Calendar & Reminders
+
+## At a glance
+
+### What is Yadavar?
+
+A Persian-language reminder app built around the Shamsi (Solar Hijri, also called Jalali) calendar. It reminds you of birthdays, anniversaries, memorials, Iranian holidays, appointments, payments and daily routines.
+
+### Is Yadavar free?
+
+Yes. Yadavar is free on Google Play, the App Store and as direct desktop downloads, and it shows no ads.
+
+### Is my data private?
+
+Yes. Events are stored only on your device. There is no Yadavar account or server. Backups to a file or to your own Google Drive are optional and can be encrypted with AES-256-GCM.
+
+### Which devices does it run on?
+
+Android phones and tablets, iPhone and iPad (iOS 15 or later), macOS, Windows and Linux (x64 and arm64).
+
+## Features
+
+- **Shamsi calendar, Gregorian too**: A full Jalali month view with optional Gregorian dates, holiday markers and a quick jump back to today.
+- **Birthdays, done properly**: Exact age, zodiac sign, Chinese zodiac animal, birthstone and Zoroastrian sign for every birthday.
+- **Anniversaries & memorials**: Persian ordinal counts like «۴۱امین سالگرد» and countdowns in years and months.
+- **Reminders that fit you**: Several alerts per event, on the day or from 1 day to 2 weeks before, each at its own exact time.
+- **Daily reminders**: Up to four times a day for routines such as medicine, water or study, with a day-arc view of today.
+- **Tehran time or local time**: Reminders follow Tehran time by default. If you live abroad, they can follow your device clock instead.
+- **Iranian holidays, automatically**: Fetch national and religious holidays with one tap, and clear them whenever you like.
+- **Categories & private mode**: Ten built-in categories plus your own, with custom icons. In private categories, notifications only say «رویداد شخصی».
+- **Encrypted backups**: Export to a file or to your own Google Drive app folder, with optional AES-256-GCM encryption.
+- **Built for desktop & iPad**: Sidebar, dashboard, a full month calendar, keyboard shortcuts, a tray icon and right-to-left notifications.
+- **Private by design**: No account, no ads, no analytics and no tracking SDKs. The core app works fully offline.
+- **Persian-first & RTL**: Designed in Persian with the Vazirmatn typeface and a warm, quiet interface.
+
+## Download
+
+- Google Play: https://play.google.com/store/apps/details?id=com.yadavar.app
+- App Store (iPhone, iPad, Apple silicon Mac): https://apps.apple.com/us/app/yadavar/id6786910689
+- Android APK: https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Android.apk
+- macOS (.dmg, universal, notarized): https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-macOS.dmg
+- Windows installer (.exe): https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Windows-Setup.exe
+- Linux AppImage: x64 https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-x86_64.AppImage · arm64 https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-arm64.AppImage
+- Debian/Ubuntu (.deb): x64 https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-amd64.deb · arm64 https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-arm64.deb
+- Fedora/RHEL (.rpm): x64 https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-x86_64.rpm · arm64 https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-aarch64.rpm
+- All files and release notes: https://github.com/shahabahreini/yadavar-privacy/releases/latest
+
+## What's new in 3.4.0
+
+- When you change the default reminder time, choose where it applies: events still on the old default, all events, or only new events.
+- Holidays get their own reminder time instead of a fixed 09:00.
+- If you live outside Iran, the time picker shows Tehran time next to your device time.
+- Fixed reminders firing twice after being moved later on the same day.
+
+Version 3.3 brought a redesigned desktop & iPad layout, an illuminated birthday panel, native desktop windows with keyboard shortcuts, and right-to-left desktop notifications.
+
+## More
+
+- Privacy policy: https://shahabahreini.github.io/yadavar-privacy/privacy.html (markdown: https://shahabahreini.github.io/yadavar-privacy/privacy.md)
+- Support & FAQ: https://shahabahreini.github.io/yadavar-privacy/support.html (markdown: https://shahabahreini.github.io/yadavar-privacy/support.md)
+- Product website (Persian): https://yadavar-web.shahabahreini.workers.dev/
+- Issues: https://github.com/shahabahreini/yadavar-privacy/issues
+
+## به فارسی
+
+یادآور اپلیکیشنی رایگان و آرام برای ثبت تولدها، سالگردها، مناسبت‌های رسمی و کارهای روزانه بر پایه‌ی تقویم شمسی (جلالی) است. رویدادهای شما فقط روی دستگاه خودتان می‌ماند؛ بدون حساب کاربری، بدون تبلیغ و بدون ردیابی.
+
+
+---
+
+# Privacy Policy: Yadavar
+
+Last updated: December 3, 2026
+
+Canonical: https://shahabahreini.github.io/yadavar-privacy/privacy.html
+
+**In short**
+
+- Your events and settings stay on your device. There is no Yadavar account or server.
+- No ads, no analytics and no tracking SDKs. Your data is never sold.
+- The app only goes online when you ask it to: to download public holidays or to use the optional Google Drive backup.
+- Backups are optional and can be encrypted with AES-256-GCM.
+
+Yadavar (یادآور) is a Persian calendar and reminder app for Android, iOS, iPadOS, macOS, Windows and Linux, developed by Shahab Bahreini Jangjoo. This policy explains what information the app handles, where it is kept and how you control it.
+
+## Data stored on your device
+
+Yadavar stores your events, event notes, categories, reminder settings and app preferences locally in the app's storage on your device. This information is not sent to a Yadavar server; none exists. You do not need an account to use Yadavar.
+
+## Backups and export
+
+You can create a local backup file. You decide where it is saved or shared through your device's share sheet or file dialog.
+
+Yadavar also supports **optional** Google Drive backup. When you connect Google Drive, the app signs in with Google OAuth 2.0 (with PKCE) and requests these scopes:
+
+- `drive.appdata`: read and write only Yadavar's own hidden app folder in your Drive. The app cannot see your other Drive files.
+- `openid` and `userinfo.email`: show which Google account is connected.
+
+Google sign-in tokens are stored in your operating system's secure storage: Keychain on iOS, iPadOS and macOS, Android Keystore-backed storage, DPAPI on Windows, or Secret Service/KWallet on Linux. They are only used to talk to Google. You can disconnect at any time in the app or from your [Google Account permissions](https://myaccount.google.com/permissions) page.
+
+Backup encryption is optional. If you enable it, backup files are encrypted with AES-256-GCM, using a key derived from your passphrase (PBKDF2), before they are saved or uploaded. Your passphrase never leaves your device and is not sent to the developer.
+
+## Notifications
+
+Reminders are local notifications scheduled by your device. Yadavar does not use remote push notifications. To deliver reminders on time, Android may ask for permission to post notifications, schedule exact alarms, restore reminders after a restart and vibrate. iOS and iPadOS ask for notification permission.
+
+## Holiday data
+
+If you choose to fetch public Persian holidays, the app downloads public calendar data from `basemax.github.io` (persian-holidays-api) and `api.persian-calendar.ir`. These requests only ask for the calendar year and never include your personal events. Like any website, these services may see your IP address, under their own privacy policies.
+
+## Diagnostics
+
+To help with troubleshooting, for example Google Drive connection problems, Yadavar keeps a short, size-limited log on your device. Values such as tokens, passwords and secrets are redacted. The log stays on your device unless you choose to share a troubleshooting report, for example by email to support.
+
+## Links that open outside the app
+
+Links to the Yadavar website, app stores or GitHub open in your browser or store app. Those sites have their own privacy policies.
+
+## What we do not do
+
+- We do not sell or share your personal information.
+- We do not use advertising SDKs.
+- We do not use analytics or third-party tracking SDKs.
+- We do not operate a server that stores your calendar events.
+- We do not track you across apps or websites.
+
+## Data retention and deletion
+
+Your data stays on your device until you delete it. You can delete events in the app, remove local data by clearing app data or uninstalling the app, and delete Google Drive backups from inside the app. You can revoke Google access from your Google Account permissions page at any time.
+
+## Children's privacy
+
+Yadavar is not directed at children under 13, and we do not knowingly collect personal information from children.
+
+## Your rights
+
+Because your data is not stored on our servers, you can access, export, correct or delete it directly in the app. For any privacy question or request, under the GDPR, CCPA or similar laws, contact us using the details below.
+
+## Changes to this policy
+
+This policy may be updated as Yadavar changes. The latest version is always posted on this page with an updated date.
+
+## Contact
+
+For privacy questions or requests, contact Shahab Bahreini Jangjoo at [shahabahreini@hotmail.com](mailto:shahabahreini@hotmail.com).
+
+
+---
+
+# Support & FAQ: Yadavar
+
+Canonical: https://shahabahreini.github.io/yadavar-privacy/support.html
+
+## Frequently asked questions
+
+### Is Yadavar free?
+
+Yes. Yadavar is free on Google Play, the App Store and as direct downloads for macOS, Windows and Linux, and it shows no ads.
+
+### Where is my data stored?
+
+Your events and settings are stored locally on your device. There is no Yadavar server. Backups are only created when you choose to make them.
+
+### Do I need an account?
+
+No. Yadavar works without any account. Connecting Google Drive is optional and only used for backups.
+
+### Can I use Yadavar without Google Drive?
+
+Yes. All calendar and reminder features work without a Google account. You can also back up to a local file.
+
+### What Google permission does Yadavar request?
+
+Only the restricted `drive.appdata` scope, plus your account email to show which account is connected. `drive.appdata` gives access to Yadavar's own hidden app folder, not to your regular Drive files.
+
+### How do I move my events to a new phone or computer?
+
+On the old device, create a backup in Settings (to a file or Google Drive). On the new device, restore it. You will see a preview and can choose to replace or add to existing events.
+
+### What happens if I forget an encrypted backup passphrase?
+
+Encrypted backups cannot be restored without the passphrase. The passphrase is never sent to the developer, so it cannot be recovered.
+
+### Why do my reminders follow Tehran time?
+
+By default, reminders use Tehran time so Iranian dates line up. If you live abroad, turn on «اعلان بر اساس ساعت دستگاه» in notification settings to use your device clock. Since 3.4.0, the time picker also shows Tehran time next to yours.
+
+### I changed the default reminder time. Which events move?
+
+Since version 3.4.0, Yadavar asks: only events still on the old default time, all events, or only new events. Daily reminders keep their own times, and holidays can follow the default or have their own time.
+
+### Reminders don't arrive on Android. What should I check?
+
+Allow notifications and exact alarms for Yadavar, turn off battery optimisation for the app, and use the test notification in Settings. Reminders are scheduled on your device and survive restarts.
+
+### Which platforms are supported?
+
+Android phones and tablets, iPhone and iPad (iOS 15+), macOS (universal), Windows 10/11 and Linux (AppImage, .deb and .rpm for x64 and arm64).
+
+### How do I delete my data?
+
+Delete events in the app, delete any backup files you created, clear app data or uninstall the app. You can also delete Drive backups in the app and revoke Google access from your Google Account permissions page.
+
+## Contact
+
+Email [shahabahreini@hotmail.com](mailto:shahabahreini@hotmail.com). For the fastest help, include your app version (Settings → About), platform, operating system version, device model and clear steps to reproduce the problem. Screenshots help too.
+
+## GitHub Issues
+
+Public bug reports, feature requests and questions are tracked on GitHub. Please search existing issues first, and never post personal data in a public issue.
+
+- Report a bug: https://github.com/shahabahreini/yadavar-privacy/issues/new?template=bug_report.md
+- Request a feature: https://github.com/shahabahreini/yadavar-privacy/issues/new?template=feature_request.md
+- Ask a question: https://github.com/shahabahreini/yadavar-privacy/issues/new?template=support_question.md
+
+## Before reporting a bug
+
+- Update Yadavar to the latest version.
+- Restart the app and try again.
+- Search existing GitHub issues to avoid duplicates.
+- For backup problems, say whether you used a local file or Google Drive.
+
+
+---
+
+# سیاست حفظ حریم خصوصی: Yadavar
+
+آخرین به‌روزرسانی: ۱۲ آذر ۱۴۰۵
+
+Canonical: https://shahabahreini.github.io/yadavar-privacy/fa/privacy.html
+
+**به‌طور خلاصه**
+
+- رویدادها و تنظیمات شما روی دستگاه خودتان می‌ماند؛ یادآور حساب کاربری یا سرور ندارد.
+- بدون تبلیغ، بدون ابزار تحلیل و بدون کیت‌های ردیابی. داده‌های شما هرگز فروخته نمی‌شود.
+- برنامه فقط وقتی خودتان بخواهید به اینترنت وصل می‌شود: برای دریافت مناسبت‌های رسمی یا پشتیبان‌گیری اختیاری در گوگل‌درایو.
+- پشتیبان‌گیری اختیاری است و می‌تواند با AES-256-GCM رمزنگاری شود.
+
+یادآور اپلیکیشن تقویم شمسی و یادآوری رویدادها برای اندروید، iOS، iPadOS، مک، ویندوز و لینوکس است که توسط شهاب بحرینی جنگجو ساخته شده است. این سند توضیح می‌دهد برنامه با چه اطلاعاتی سروکار دارد، آن‌ها را کجا نگه می‌دارد و شما چگونه کنترلشان می‌کنید.
+
+## داده‌های ذخیره‌شده روی دستگاه
+
+یادآور رویدادها، یادداشت‌ها، دسته‌بندی‌ها، تنظیمات یادآوری و ترجیحات برنامه را به‌صورت محلی در حافظه‌ی برنامه روی دستگاه شما ذخیره می‌کند. این اطلاعات به هیچ سروری فرستاده نمی‌شود، چون یادآور سروری ندارد. برای استفاده از یادآور به حساب کاربری نیاز ندارید.
+
+## پشتیبان‌گیری و خروجی
+
+می‌توانید فایل پشتیبان محلی بسازید و خودتان تعیین کنید کجا ذخیره یا با چه کسی هم‌رسانی شود.
+
+یادآور از پشتیبان‌گیری **اختیاری** در گوگل‌درایو هم پشتیبانی می‌کند. با اتصال گوگل‌درایو، برنامه از طریق Google OAuth 2.0 (با PKCE) وارد می‌شود و این دسترسی‌ها را درخواست می‌کند:
+
+- `drive.appdata`: فقط خواندن و نوشتن در پوشه‌ی پنهان مخصوص یادآور در درایو شما؛ برنامه به فایل‌های دیگر درایو دسترسی ندارد.
+- `openid` و `userinfo.email`: برای نمایش اینکه کدام حساب گوگل متصل است.
+
+توکن‌های ورود گوگل در فضای امن سیستم‌عامل ذخیره می‌شوند: Keychain در iOS، iPadOS و مک، فضای امن مبتنی بر Android Keystore، DPAPI در ویندوز یا Secret Service/KWallet در لینوکس. این توکن‌ها فقط برای ارتباط با گوگل استفاده می‌شوند. هر زمان بخواهید می‌توانید اتصال را از داخل برنامه یا از صفحه‌ی [دسترسی‌های حساب گوگل](https://myaccount.google.com/permissions) قطع کنید.
+
+رمزنگاری پشتیبان اختیاری است. اگر فعالش کنید، فایل‌ها پیش از ذخیره یا بارگذاری با AES-256-GCM و کلیدی برگرفته از گذرواژه‌ی شما (PBKDF2) رمزنگاری می‌شوند. گذرواژه هرگز از دستگاه شما خارج نمی‌شود و برای توسعه‌دهنده فرستاده نمی‌شود.
+
+## اعلان‌ها
+
+یادآوری‌ها اعلان‌های محلی هستند که دستگاه شما زمان‌بندی می‌کند و یادآور از اعلان‌های ارسالی از سرور (Push) استفاده نمی‌کند. برای ارسال به‌موقع یادآوری‌ها، اندروید ممکن است اجازه‌ی نمایش اعلان، زمان‌بندی دقیق هشدار، بازیابی یادآوری‌ها پس از راه‌اندازی مجدد و لرزش را درخواست کند. iOS و iPadOS فقط اجازه‌ی اعلان را می‌خواهند.
+
+## داده‌های مناسبت‌ها
+
+اگر دریافت مناسبت‌های رسمی را انتخاب کنید، برنامه داده‌های عمومی تقویم را از `basemax.github.io` (persian-holidays-api) و `api.persian-calendar.ir` دریافت می‌کند. این درخواست‌ها فقط سال موردنظر را شامل می‌شوند و هیچ‌وقت رویدادهای شخصی شما را در بر ندارند. مانند هر وب‌سایتی، این سرویس‌ها ممکن است نشانی IP شما را طبق سیاست‌های خودشان ببینند.
+
+## گزارش عیب‌یابی
+
+برای کمک به رفع مشکل، مثلاً در اتصال به گوگل‌درایو، یادآور گزارش کوتاه و محدودی روی دستگاه نگه می‌دارد. مقادیری مثل توکن، گذرواژه و کلیدهای محرمانه در آن پنهان می‌شوند. این گزارش روی دستگاه شما می‌ماند، مگر اینکه خودتان آن را مثلاً با ایمیل برای پشتیبانی بفرستید.
+
+## پیوندهای خارج از برنامه
+
+پیوندهای وب‌سایت یادآور، فروشگاه‌های برنامه یا گیت‌هاب در مرورگر یا فروشگاه باز می‌شوند و این سایت‌ها سیاست حریم خصوصی خودشان را دارند.
+
+## کارهایی که انجام نمی‌دهیم
+
+- اطلاعات شخصی شما را نمی‌فروشیم و با کسی به اشتراک نمی‌گذاریم.
+- از کیت‌های تبلیغاتی استفاده نمی‌کنیم.
+- از ابزارهای تحلیل یا ردیابی شخص ثالث استفاده نمی‌کنیم.
+- سروری برای نگهداری رویدادهای تقویم شما نداریم.
+- شما را در برنامه‌ها یا وب‌سایت‌های دیگر ردیابی نمی‌کنیم.
+
+## نگهداری و حذف داده‌ها
+
+داده‌های شما تا زمانی که خودتان حذفشان نکنید روی دستگاهتان می‌ماند. می‌توانید رویدادها را در برنامه حذف کنید، با پاک‌کردن داده‌های برنامه یا حذف آن، داده‌های محلی را پاک کنید و پشتیبان‌های گوگل‌درایو را از داخل برنامه حذف کنید. دسترسی گوگل را هم هر زمان می‌توانید از صفحه‌ی دسترسی‌های حساب گوگل لغو کنید.
+
+## حریم خصوصی کودکان
+
+یادآور برای کودکان زیر ۱۳ سال طراحی نشده و ما آگاهانه اطلاعات شخصی کودکان را جمع‌آوری نمی‌کنیم.
+
+## حقوق شما
+
+چون داده‌های شما روی سرورهای ما ذخیره نمی‌شود، می‌توانید مستقیماً در برنامه به آن‌ها دسترسی داشته باشید، خروجی بگیرید، اصلاحشان کنید یا حذفشان کنید. برای هر پرسش یا درخواست درباره‌ی حریم خصوصی با ما تماس بگیرید.
+
+## تغییرات این سیاست
+
+این سیاست ممکن است همراه با تغییرات یادآور به‌روز شود. آخرین نسخه همیشه با تاریخ به‌روزرسانی در همین صفحه منتشر می‌شود.
+
+## تماس
+
+برای پرسش‌ها یا درخواست‌های مربوط به حریم خصوصی با شهاب بحرینی جنگجو از طریق [shahabahreini@hotmail.com](mailto:shahabahreini@hotmail.com) در تماس باشید.
+
+
+---
+
+# پشتیبانی و پرسش‌های متداول: Yadavar
+
+Canonical: https://shahabahreini.github.io/yadavar-privacy/fa/support.html
+
+## پرسش‌های متداول
+
+### آیا یادآور رایگان است؟
+
+بله. یادآور در گوگل‌پلی، اپ‌استور و نسخه‌های مستقیم مک، ویندوز و لینوکس رایگان است و تبلیغ ندارد.
+
+### داده‌های من کجا ذخیره می‌شود؟
+
+رویدادها و تنظیمات شما به‌صورت محلی روی دستگاه خودتان ذخیره می‌شود و یادآور سروری ندارد. پشتیبان فقط وقتی ساخته می‌شود که خودتان بخواهید.
+
+### آیا به حساب کاربری نیاز دارم؟
+
+خیر. یادآور بدون هیچ حساب کاربری کار می‌کند. اتصال گوگل‌درایو اختیاری و فقط برای پشتیبان‌گیری است.
+
+### آیا بدون گوگل‌درایو می‌توانم از یادآور استفاده کنم؟
+
+بله. همه‌ی امکانات تقویم و یادآوری بدون حساب گوگل کار می‌کنند و می‌توانید در فایل محلی هم پشتیبان بگیرید.
+
+### یادآور چه دسترسی‌ای از گوگل می‌خواهد؟
+
+فقط دسترسی محدود `drive.appdata` و ایمیل حساب، برای نمایش اینکه کدام حساب متصل است. `drive.appdata` فقط به پوشه‌ی پنهان مخصوص یادآور دسترسی دارد، نه به فایل‌های معمولی درایو شما.
+
+### چگونه رویدادهایم را به گوشی یا رایانه‌ی جدید منتقل کنم؟
+
+در دستگاه قبلی از بخش تنظیمات پشتیبان بگیرید (فایل یا گوگل‌درایو) و در دستگاه جدید بازیابی کنید. پیش‌نمایش را می‌بینید و می‌توانید جایگزین یا اضافه کنید.
+
+### اگر گذرواژه‌ی پشتیبان رمزنگاری‌شده را فراموش کنم چه می‌شود؟
+
+پشتیبان رمزنگاری‌شده بدون گذرواژه قابل بازیابی نیست. گذرواژه هرگز برای توسعه‌دهنده فرستاده نمی‌شود و بازیابی آن ممکن نیست.
+
+### چرا یادآوری‌ها با ساعت تهران تنظیم می‌شوند؟
+
+به‌طور پیش‌فرض یادآوری‌ها با ساعت تهران هماهنگ‌اند تا با تاریخ‌های ایران جور باشند. اگر خارج از ایران هستید، گزینه‌ی «اعلان بر اساس ساعت دستگاه» را در تنظیمات اعلان روشن کنید. از نسخه‌ی ۳.۴.۰ انتخابگر ساعت، ساعت تهران را هم کنار ساعت شما نشان می‌دهد.
+
+### ساعت یادآوری پیش‌فرض را عوض کردم؛ کدام رویدادها تغییر می‌کنند؟
+
+از نسخه‌ی ۳.۴.۰ یادآور می‌پرسد: فقط رویدادهایی که ساعت پیش‌فرض دارند، همه‌ی رویدادها یا فقط رویدادهای جدید. یادآورهای روزانه ساعت خودشان را نگه می‌دارند و مناسبت‌ها می‌توانند از ساعت پیش‌فرض پیروی کنند یا ساعت جداگانه داشته باشند.
+
+### یادآوری‌ها در اندروید نمی‌رسند؛ چه چیزی را بررسی کنم؟
+
+اجازه‌ی اعلان و هشدار دقیق را برای یادآور فعال کنید، بهینه‌سازی باتری را برای برنامه خاموش کنید و از اعلان آزمایشی در تنظیمات استفاده کنید. یادآوری‌ها روی دستگاه زمان‌بندی می‌شوند و پس از راه‌اندازی مجدد هم باقی می‌مانند.
+
+### یادآور روی چه پلتفرم‌هایی کار می‌کند؟
+
+گوشی و تبلت اندروید، آیفون و آیپد (iOS 15 به بالا)، macOS (یونیورسال)، ویندوز ۱۰ و ۱۱ و لینوکس (AppImage، ‎.deb و ‎.rpm برای x64 و arm64).
+
+### چگونه داده‌هایم را حذف کنم؟
+
+رویدادها را در برنامه حذف کنید، فایل‌های پشتیبان را پاک کنید، داده‌های برنامه را پاک کنید یا برنامه را حذف کنید. پشتیبان‌های درایو را هم می‌توانید در برنامه حذف و دسترسی گوگل را از حساب گوگل لغو کنید.
+
+## تماس
+
+ایمیل: [shahabahreini@hotmail.com](mailto:shahabahreini@hotmail.com). برای پاسخ سریع‌تر، نسخه‌ی برنامه (تنظیمات ← درباره)، پلتفرم، نسخه‌ی سیستم‌عامل، مدل دستگاه و مراحل دقیق بروز مشکل را بنویسید. تصویر صفحه هم کمک می‌کند.
+
+## گزارش در گیت‌هاب
+
+گزارش مشکلات، پیشنهادها و پرسش‌ها به‌صورت عمومی در گیت‌هاب پیگیری می‌شوند. لطفاً پیش از ثبت، موارد موجود را جست‌وجو کنید و هرگز اطلاعات شخصی را در گزارش عمومی ننویسید.
+
+- Report a bug: https://github.com/shahabahreini/yadavar-privacy/issues/new?template=bug_report.md
+- Request a feature: https://github.com/shahabahreini/yadavar-privacy/issues/new?template=feature_request.md
+- Ask a question: https://github.com/shahabahreini/yadavar-privacy/issues/new?template=support_question.md
+
+## پیش از گزارش مشکل
+
+- یادآور را به آخرین نسخه به‌روز کنید.
+- برنامه را دوباره باز کنید و دوباره امتحان کنید.
+- گزارش‌های موجود در گیت‌هاب را جست‌وجو کنید.
+- برای مشکلات پشتیبان‌گیری، بنویسید از فایل محلی استفاده کرده‌اید یا گوگل‌درایو.

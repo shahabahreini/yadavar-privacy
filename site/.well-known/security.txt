@@ -1,0 +1,5 @@
+Contact: mailto:shahabahreini@hotmail.com
+Expires: 2027-12-03T00:00:00.000Z
+Preferred-Languages: en, fa
+Canonical: https://shahabahreini.github.io/yadavar-privacy/.well-known/security.txt
+Policy: https://github.com/shahabahreini/yadavar-privacy/blob/main/SECURITY.md

@@ -1,168 +1,563 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Public support, privacy policy, and issue reporting for Yadavar." />
-  <title>Yadavar Public Support</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yadavar: Persian (Shamsi) Calendar &amp; Reminder App</title>
+  <meta name="description" content="Yadavar (یادآور) is a free, private Persian calendar app for birthdays, anniversaries and Shamsi date reminders on Android, iOS, Mac, Windows and Linux." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="Shahab Bahreini Jangjoo" />
+  <meta name="application-name" content="Yadavar" />
+  <meta name="apple-itunes-app" content="app-id=6786910689" />
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1c1914" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="canonical" href="https://shahabahreini.github.io/yadavar-privacy/" />
+  <link rel="alternate" hreflang="en" href="https://shahabahreini.github.io/yadavar-privacy/" />
+  <link rel="alternate" hreflang="fa" href="https://shahabahreini.github.io/yadavar-privacy/fa/" />
+  <link rel="alternate" hreflang="x-default" href="https://shahabahreini.github.io/yadavar-privacy/" />
+  <link rel="alternate" type="text/markdown" href="https://shahabahreini.github.io/yadavar-privacy/index.md" title="Markdown version" />
+  <link rel="icon" href="./favicon.ico" sizes="48x48" />
+  <link rel="icon" href="./assets/icons/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="preload" href="./assets/fonts/vazirmatn-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/screenshots/phone-home.webp" as="image" type="image/webp" fetchpriority="high" />
   <link rel="stylesheet" href="./styles.css" />
-</head>
 
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Yadavar · یادآور" />
+  <meta property="og:title" content="Yadavar: Persian (Shamsi) Calendar &amp; Reminder App" />
+  <meta property="og:description" content="Yadavar (یادآور) is a free, private Persian calendar app for birthdays, anniversaries and Shamsi date reminders on Android, iOS, Mac, Windows and Linux." />
+  <meta property="og:url" content="https://shahabahreini.github.io/yadavar-privacy/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="fa_IR" />
+  <meta property="og:image" content="https://shahabahreini.github.io/yadavar-privacy/assets/og/og-en.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Yadavar, a Persian (Shamsi) calendar and event reminder app, shown on a phone" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yadavar: Persian (Shamsi) Calendar &amp; Reminder App" />
+  <meta name="twitter:description" content="Yadavar (یادآور) is a free, private Persian calendar app for birthdays, anniversaries and Shamsi date reminders on Android, iOS, Mac, Windows and Linux." />
+  <meta name="twitter:image" content="https://shahabahreini.github.io/yadavar-privacy/assets/og/og-en.jpg" />
+  <meta name="twitter:image:alt" content="Yadavar, a Persian (Shamsi) calendar and event reminder app, shown on a phone" />
+
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://shahabahreini.github.io/yadavar-privacy/#developer",
+   "name": "Shahab Bahreini Jangjoo",
+   "alternateName": "شهاب بحرینی جنگجو",
+   "url": "https://github.com/shahabahreini",
+   "email": "mailto:shahabahreini@hotmail.com",
+   "sameAs": [
+    "https://github.com/shahabahreini"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://shahabahreini.github.io/yadavar-privacy/#website",
+   "url": "https://shahabahreini.github.io/yadavar-privacy/",
+   "name": "Yadavar",
+   "alternateName": [
+    "یادآور",
+    "Yadavar Persian Calendar"
+   ],
+   "inLanguage": [
+    "en",
+    "fa"
+   ],
+   "publisher": {
+    "@id": "https://shahabahreini.github.io/yadavar-privacy/#developer"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://shahabahreini.github.io/yadavar-privacy/#app-mobile",
+   "name": "Yadavar",
+   "alternateName": "یادآور",
+   "description": "Yadavar (یادآور) is a free Shamsi (Jalali) calendar and event reminder app for birthdays, anniversaries, Iranian holidays and daily routines. Your events stay on your device. There is no account, no ads and no tracking.",
+   "applicationCategory": "ProductivityApplication",
+   "applicationSubCategory": "Calendar & Reminders",
+   "inLanguage": "fa",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+   },
+   "image": "https://shahabahreini.github.io/yadavar-privacy/assets/icons/icon-512.png",
+   "screenshot": [
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/phone-home.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/phone-calendar.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/phone-events.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/phone-settings.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/desktop-home.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/desktop-calendar.webp"
+   ],
+   "featureList": [
+    "Shamsi calendar, Gregorian too: A full Jalali month view with optional Gregorian dates, holiday markers and a quick jump back to today.",
+    "Birthdays, done properly: Exact age, zodiac sign, Chinese zodiac animal, birthstone and Zoroastrian sign for every birthday.",
+    "Anniversaries & memorials: Persian ordinal counts like «۴۱امین سالگرد» and countdowns in years and months.",
+    "Reminders that fit you: Several alerts per event, on the day or from 1 day to 2 weeks before, each at its own exact time.",
+    "Daily reminders: Up to four times a day for routines such as medicine, water or study, with a day-arc view of today.",
+    "Tehran time or local time: Reminders follow Tehran time by default. If you live abroad, they can follow your device clock instead.",
+    "Iranian holidays, automatically: Fetch national and religious holidays with one tap, and clear them whenever you like.",
+    "Categories & private mode: Ten built-in categories plus your own, with custom icons. In private categories, notifications only say «رویداد شخصی».",
+    "Encrypted backups: Export to a file or to your own Google Drive app folder, with optional AES-256-GCM encryption.",
+    "Built for desktop & iPad: Sidebar, dashboard, a full month calendar, keyboard shortcuts, a tray icon and right-to-left notifications.",
+    "Private by design: No account, no ads, no analytics and no tracking SDKs. The core app works fully offline.",
+    "Persian-first & RTL: Designed in Persian with the Vazirmatn typeface and a warm, quiet interface."
+   ],
+   "author": {
+    "@id": "https://shahabahreini.github.io/yadavar-privacy/#developer"
+   },
+   "publisher": {
+    "@id": "https://shahabahreini.github.io/yadavar-privacy/#developer"
+   },
+   "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://shahabahreini.github.io/yadavar-privacy/support.html"
+   },
+   "privacyPolicy": "https://shahabahreini.github.io/yadavar-privacy/privacy.html",
+   "keywords": "Persian calendar, Shamsi calendar, Jalali calendar, Solar Hijri, birthday reminder, anniversary reminder, Iranian holidays, تقویم شمسی, یادآور تولد",
+   "operatingSystem": "Android, iOS 15+, iPadOS 15+",
+   "softwareVersion": "3.4.0",
+   "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.yadavar.app",
+    "https://apps.apple.com/us/app/yadavar/id6786910689",
+    "https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Android.apk"
+   ],
+   "installUrl": "https://play.google.com/store/apps/details?id=com.yadavar.app",
+   "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.yadavar.app",
+    "https://apps.apple.com/us/app/yadavar/id6786910689",
+    "https://yadavar-web.shahabahreini.workers.dev/"
+   ],
+   "permissions": "Notifications; exact alarms (Android); run at startup to restore reminders (Android); vibration"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://shahabahreini.github.io/yadavar-privacy/#app-desktop",
+   "name": "Yadavar",
+   "alternateName": "یادآور",
+   "description": "Yadavar (یادآور) is a free Shamsi (Jalali) calendar and event reminder app for birthdays, anniversaries, Iranian holidays and daily routines. Your events stay on your device. There is no account, no ads and no tracking.",
+   "applicationCategory": "ProductivityApplication",
+   "applicationSubCategory": "Calendar & Reminders",
+   "inLanguage": "fa",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+   },
+   "image": "https://shahabahreini.github.io/yadavar-privacy/assets/icons/icon-512.png",
+   "screenshot": [
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/phone-home.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/phone-calendar.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/phone-events.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/phone-settings.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/desktop-home.webp",
+    "https://shahabahreini.github.io/yadavar-privacy/assets/screenshots/desktop-calendar.webp"
+   ],
+   "featureList": [
+    "Shamsi calendar, Gregorian too: A full Jalali month view with optional Gregorian dates, holiday markers and a quick jump back to today.",
+    "Birthdays, done properly: Exact age, zodiac sign, Chinese zodiac animal, birthstone and Zoroastrian sign for every birthday.",
+    "Anniversaries & memorials: Persian ordinal counts like «۴۱امین سالگرد» and countdowns in years and months.",
+    "Reminders that fit you: Several alerts per event, on the day or from 1 day to 2 weeks before, each at its own exact time.",
+    "Daily reminders: Up to four times a day for routines such as medicine, water or study, with a day-arc view of today.",
+    "Tehran time or local time: Reminders follow Tehran time by default. If you live abroad, they can follow your device clock instead.",
+    "Iranian holidays, automatically: Fetch national and religious holidays with one tap, and clear them whenever you like.",
+    "Categories & private mode: Ten built-in categories plus your own, with custom icons. In private categories, notifications only say «رویداد شخصی».",
+    "Encrypted backups: Export to a file or to your own Google Drive app folder, with optional AES-256-GCM encryption.",
+    "Built for desktop & iPad: Sidebar, dashboard, a full month calendar, keyboard shortcuts, a tray icon and right-to-left notifications.",
+    "Private by design: No account, no ads, no analytics and no tracking SDKs. The core app works fully offline.",
+    "Persian-first & RTL: Designed in Persian with the Vazirmatn typeface and a warm, quiet interface."
+   ],
+   "author": {
+    "@id": "https://shahabahreini.github.io/yadavar-privacy/#developer"
+   },
+   "publisher": {
+    "@id": "https://shahabahreini.github.io/yadavar-privacy/#developer"
+   },
+   "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://shahabahreini.github.io/yadavar-privacy/support.html"
+   },
+   "privacyPolicy": "https://shahabahreini.github.io/yadavar-privacy/privacy.html",
+   "keywords": "Persian calendar, Shamsi calendar, Jalali calendar, Solar Hijri, birthday reminder, anniversary reminder, Iranian holidays, تقویم شمسی, یادآور تولد",
+   "operatingSystem": "macOS, Windows 10, Windows 11, Linux",
+   "processorRequirements": "x64 or arm64",
+   "downloadUrl": "https://github.com/shahabahreini/yadavar-privacy/releases/latest",
+   "installUrl": "https://github.com/shahabahreini/yadavar-privacy/releases/latest",
+   "releaseNotes": "https://github.com/shahabahreini/yadavar-privacy/releases/latest",
+   "sameAs": [
+    "https://yadavar-web.shahabahreini.workers.dev/"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://shahabahreini.github.io/yadavar-privacy/#webpage",
+   "url": "https://shahabahreini.github.io/yadavar-privacy/",
+   "name": "Yadavar: Persian (Shamsi) Calendar & Reminder App",
+   "description": "Yadavar (یادآور) is a free, private Persian calendar app for birthdays, anniversaries and Shamsi date reminders on Android, iOS, Mac, Windows and Linux.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://shahabahreini.github.io/yadavar-privacy/#website"
+   },
+   "about": {
+    "@id": "https://shahabahreini.github.io/yadavar-privacy/#app-mobile"
+   },
+   "dateModified": "2026-12-03",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://shahabahreini.github.io/yadavar-privacy/assets/og/og-en.jpg",
+    "width": 1200,
+    "height": 630
+   },
+   "mainEntity": {
+    "@id": "https://shahabahreini.github.io/yadavar-privacy/#app-mobile"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shahabahreini.github.io/yadavar-privacy/#glance",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Yadavar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Persian-language reminder app built around the Shamsi (Solar Hijri, also called Jalali) calendar. It reminds you of birthdays, anniversaries, memorials, Iranian holidays, appointments, payments and daily routines."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Yadavar free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Yadavar is free on Google Play, the App Store and as direct desktop downloads, and it shows no ads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my data private?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Events are stored only on your device. There is no Yadavar account or server. Backups to a file or to your own Google Drive are optional and can be encrypted with AES-256-GCM."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which devices does it run on?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android phones and tablets, iPhone and iPad (iOS 15 or later), macOS, Windows and Linux (x64 and arm64)."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="./index.html">Yadavar Public Support</a>
-      <nav class="links">
+      <a class="brand" href="./" aria-label="Yadavar home">
+        <img src="./assets/img/logo-128.webp" width="36" height="36" alt="" />
+        <span>Yadavar <small>Persian calendar</small></span>
+      </a>
+      <nav class="links" aria-label="Main">
+        <a href="#features">Features</a>
         <a href="#download">Download</a>
         <a href="./privacy.html">Privacy</a>
         <a href="./support.html">Support</a>
-        <a href="https://github.com/shahabahreini/yadavar-privacy/issues">Issues</a>
-        <a href="https://yadavar-web.shahabahreini.workers.dev/">Website</a>
+        <a class="lang" href="./fa/" hreflang="fa" lang="fa" aria-label="Persian version">فارسی</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
+  <main id="main">
     <section class="hero">
-      <div class="eyebrow">Yadavar · یادآور</div>
-      <h1>Privacy, support, and downloads.</h1>
-      <p>Official downloads, privacy policy, support guides, and issue reporting for Yadavar.</p>
-      <div class="actions">
-        <a class="button" href="#download">Download App</a>
-        <a class="button secondary" href="./privacy.html">Privacy Policy</a>
-        <a class="button secondary" href="./support.html">Support</a>
+      <div class="wrap hero-grid">
+        <div>
+          <img class="hero-logo" src="./assets/img/logo-256.webp" width="72" height="72" alt="Yadavar logo" />
+          <p class="eyebrow" style="margin-top:22px">Yadavar · یادآور</p>
+          <h1>Remember every Persian date that matters.</h1>
+          <p class="lead">Yadavar (یادآور) is a free Shamsi (Jalali) calendar and event reminder app for birthdays, anniversaries, Iranian holidays and daily routines. Your events stay on your device. There is no account, no ads and no tracking.</p>
+          <div class="actions">
+            <a class="button accent" href="#download">Download Yadavar</a>
+            <a class="button secondary" href="#features">See features</a>
+          </div>
+          <div class="hero-badges">
+          <span class="pill"><span class="dot" aria-hidden="true"></span>Free</span>
+          <span class="pill"><span class="dot" aria-hidden="true"></span>No ads</span>
+          <span class="pill"><span class="dot" aria-hidden="true"></span>Offline-first</span>
+          <span class="pill"><span class="dot" aria-hidden="true"></span>Android · iOS · Mac · Windows · Linux</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="phone" src="./assets/screenshots/phone-home.webp" width="600" height="1300" fetchpriority="high" alt="Yadavar home screen in Persian, showing today&#x27;s Shamsi date, the next event and upcoming birthdays and anniversaries" />
+        </div>
       </div>
     </section>
 
-    <section id="download" class="content download-section">
-      <div class="download-header">
-        <div class="eyebrow">Get Yadavar</div>
-        <h2>Download Yadavar</h2>
-        <p>Available on mobile via Google Play and Apple App Store, plus standalone desktop builds for macOS, Windows, and Linux.</p>
-      </div>
-
-      <div class="download-grid">
-        <article class="download-card">
-          <div class="download-card-header">
-            <h3>Mobile Apps</h3>
-            <span class="badge">iOS &amp; Android</span>
-          </div>
-          <p>Install Yadavar directly from the official mobile app stores:</p>
-          <div class="store-buttons">
-            <a class="store-button" href="https://play.google.com/store/apps/details?id=com.yadavar.app" target="_blank" rel="noopener noreferrer">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M3.609 1.814L13.792 12 3.61 22.186c-.37-.367-.61-.925-.61-1.637V3.451c0-.712.24-1.27.609-1.637zm11.242 11.244l2.122-2.122-11.96-6.84 9.838 8.962zm0 1.884l-9.838 8.962 11.96-6.84-2.122-2.122zm1.414-1.414l2.766-1.582c.866-.495.866-1.305 0-1.8l-2.766-1.582-2.062 2.062 2.062 2.102z"/>
-              </svg>
-              <div class="store-text">
-                <span class="store-label">GET IT ON</span>
-                <span class="store-name">Google Play</span>
-              </div>
-            </a>
-            <a class="store-button" href="https://apps.apple.com/us/app/yadavar/id6786910689" target="_blank" rel="noopener noreferrer">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 0.92-2.85-.9.04-2 .6-2.65 1.36-.58.67-1.09 1.74-.95 2.77 1.01.08 2.06-.52 2.68-1.28z"/>
-              </svg>
-              <div class="store-text">
-                <span class="store-label">Download on the</span>
-                <span class="store-name">App Store</span>
-              </div>
-            </a>
-            <a class="store-button" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Android.apk" target="_blank" rel="noopener noreferrer">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
-              </svg>
-              <div class="store-text">
-                <span class="store-label">Direct download</span>
-                <span class="store-name">Android APK</span>
-              </div>
-            </a>
-          </div>
+    <section class="section" id="about" aria-labelledby="glance-h">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">At a glance</p>
+          <h2 id="glance-h">Yadavar in four answers</h2>
+        </div>
+        <div class="answers">
+        <article class="answer">
+          <h3>What is Yadavar?</h3>
+          <p>A Persian-language reminder app built around the Shamsi (Solar Hijri, also called Jalali) calendar. It reminds you of birthdays, anniversaries, memorials, Iranian holidays, appointments, payments and daily routines.</p>
         </article>
+        <article class="answer">
+          <h3>Is Yadavar free?</h3>
+          <p>Yes. Yadavar is free on Google Play, the App Store and as direct desktop downloads, and it shows no ads.</p>
+        </article>
+        <article class="answer">
+          <h3>Is my data private?</h3>
+          <p>Yes. Events are stored only on your device. There is no Yadavar account or server. Backups to a file or to your own Google Drive are optional and can be encrypted with AES-256-GCM.</p>
+        </article>
+        <article class="answer">
+          <h3>Which devices does it run on?</h3>
+          <p>Android phones and tablets, iPhone and iPad (iOS 15 or later), macOS, Windows and Linux (x64 and arm64).</p>
+        </article>
+        </div>
+      </div>
+    </section>
 
-        <article class="download-card">
-          <div class="download-card-header">
-            <h3>Desktop Builds</h3>
-            <span class="badge badge-accent">v3.3.0 Latest</span>
-          </div>
-          <p>Standalone desktop installers from the latest GitHub Release:</p>
-          <ul class="asset-list">
-            <li>
-              <a class="asset-link" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-macOS.dmg">
-                <span class="platform">macOS — universal (.dmg)</span>
-                <span class="download-action">Download</span>
-              </a>
-            </li>
-            <li>
-              <a class="asset-link" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Windows-Setup.exe">
-                <span class="platform">Windows installer (.exe)</span>
-                <span class="download-action">Download</span>
-              </a>
-            </li>
-            <li>
-              <a class="asset-link" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-x64.deb">
-                <span class="platform">Ubuntu / Debian (.deb)</span>
-                <span class="download-action">Download</span>
-              </a>
-            </li>
-            <li>
-              <a class="asset-link" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-x64.AppImage">
-                <span class="platform">Linux (.AppImage)</span>
-                <span class="download-action">Download</span>
-              </a>
-            </li>
-            <li>
-              <a class="asset-link" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-x64.rpm">
-                <span class="platform">Fedora / RHEL (.rpm)</span>
-                <span class="download-action">Download</span>
-              </a>
-            </li>
+    <section class="section section-alt" id="features" aria-labelledby="features-h">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2 id="features-h">A calm calendar that remembers for you</h2>
+          <p>Everything a Persian calendar should do, designed right-to-left from the start.</p>
+        </div>
+        <div class="features">
+        <article class="feature">
+          <div class="ficon" style="--c:var(--warm)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+          <h3>Shamsi calendar, Gregorian too</h3>
+          <p>A full Jalali month view with optional Gregorian dates, holiday markers and a quick jump back to today.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--rose)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M5 21v-7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7"/><path d="M5 16c1.5 0 1.5 1 3.5 1s2-1 3.5-1 1.5 1 3.5 1 2-1 3.5-1"/><path d="M12 12V8M12 5.5c-.8 0-1.2-.6-1-1.3L12 2l1 2.2c.2.7-.2 1.3-1 1.3z"/></svg></div>
+          <h3>Birthdays, done properly</h3>
+          <p>Exact age, zodiac sign, Chinese zodiac animal, birthstone and Zoroastrian sign for every birthday.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--sage-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 6.6a5 5 0 0 0-8.8-2.1 5 5 0 0 0-8.8 2.1c-.6 3.4 2.3 7 8.8 12.4 6.5-5.4 9.4-9 8.8-12.4z"/></svg></div>
+          <h3>Anniversaries &amp; memorials</h3>
+          <p>Persian ordinal counts like «۴۱امین سالگرد» and countdowns in years and months.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--warm)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+          <h3>Reminders that fit you</h3>
+          <p>Several alerts per event, on the day or from 1 day to 2 weeks before, each at its own exact time.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--firouzeh)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+          <h3>Daily reminders</h3>
+          <p>Up to four times a day for routines such as medicine, water or study, with a day-arc view of today.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Tehran time or local time</h3>
+          <p>Reminders follow Tehran time by default. If you live abroad, they can follow your device clock instead.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--plum)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></div>
+          <h3>Iranian holidays, automatically</h3>
+          <p>Fetch national and religious holidays with one tap, and clear them whenever you like.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--warm)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
+          <h3>Categories &amp; private mode</h3>
+          <p>Ten built-in categories plus your own, with custom icons. In private categories, notifications only say «رویداد شخصی».</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--sage-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+          <h3>Encrypted backups</h3>
+          <p>Export to a file or to your own Google Drive app folder, with optional AES-256-GCM encryption.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <h3>Built for desktop &amp; iPad</h3>
+          <p>Sidebar, dashboard, a full month calendar, keyboard shortcuts, a tray icon and right-to-left notifications.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--sage-soft)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Private by design</h3>
+          <p>No account, no ads, no analytics and no tracking SDKs. The core app works fully offline.</p>
+        </article>
+        <article class="feature">
+          <div class="ficon" style="--c:var(--rose)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg></div>
+          <h3>Persian-first &amp; RTL</h3>
+          <p>Designed in Persian with the Vazirmatn typeface and a warm, quiet interface.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" aria-labelledby="shots-h">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Screenshots</p>
+          <h2 id="shots-h">See Yadavar on phone and desktop</h2>
+          <p>The same calm design on every screen: phone, tablet and desktop.</p>
+        </div>
+        <figure class="desktop-shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="./assets/screenshots/desktop-home.webp" width="1600" height="1000" loading="lazy" alt="Yadavar desktop app on macOS: a home dashboard with the next event and a grid of upcoming events, and a sidebar on the right" />
+        </figure>
+        <div class="shots">
+        <figure>
+          <img src="./assets/screenshots/phone-home.webp" width="600" height="1300" loading="lazy" alt="Yadavar phone home screen with today&#x27;s Shamsi date and upcoming events" />
+          <figcaption>Home</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/screenshots/phone-calendar.webp" width="600" height="1300" loading="lazy" alt="Yadavar Shamsi (Jalali) month calendar with holidays marked" />
+          <figcaption>Shamsi calendar</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/screenshots/phone-events.webp" width="600" height="1300" loading="lazy" alt="Yadavar events list grouped by category, with countdowns" />
+          <figcaption>Events</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/screenshots/phone-settings.webp" width="600" height="1300" loading="lazy" alt="Yadavar settings for notifications, holidays and backups" />
+          <figcaption>Settings</figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="download" aria-labelledby="download-h">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Get Yadavar</p>
+          <h2 id="download-h">Download Yadavar for free</h2>
+          <p>Install from Google Play or the App Store, or download a signed build directly from GitHub Releases.</p>
+        </div>
+        <div class="download-grid">
+          <article class="download-card">
+            <div class="download-card-header">
+              <h3>Mobile &amp; tablet</h3>
+              <span class="badge badge-accent">v3.4.0</span>
+            </div>
+            <p>Android phones and tablets · iPhone &amp; iPad on iOS 15 or later.</p>
+            <div class="store-buttons">
+              <a class="store-button" href="https://play.google.com/store/apps/details?id=com.yadavar.app" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186c-.37-.367-.61-.925-.61-1.637V3.451c0-.712.24-1.27.609-1.637zm11.242 11.244l2.122-2.122-11.96-6.84 9.838 8.962zm0 1.884l-9.838 8.962 11.96-6.84-2.122-2.122zm1.414-1.414l2.766-1.582c.866-.495.866-1.305 0-1.8l-2.766-1.582-2.062 2.062 2.062 2.102z"/></svg><span class="store-text"><span class="store-label">GET IT ON</span><span class="store-name">Google Play</span></span></a>
+              <a class="store-button" href="https://apps.apple.com/us/app/yadavar/id6786910689" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8.92-2.85-.9.04-2 .6-2.65 1.36-.58.67-1.09 1.74-.95 2.77 1.01.08 2.06-.52 2.68-1.28z"/></svg><span class="store-text"><span class="store-label">Download on the</span><span class="store-name">App Store</span></span></a>
+              <a class="store-button" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Android.apk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span class="store-text"><span class="store-label">Direct download</span><span class="store-name">Android APK</span></span></a>
+            </div>
+          </article>
+          <article class="download-card">
+            <div class="download-card-header">
+              <h3>Desktop</h3>
+              <span class="badge">Latest release</span>
+            </div>
+            <p>Signed desktop installers. These links always point to the newest release.</p>
+            <div class="asset-group">
+              <h4>macOS &amp; Windows</h4>
+              <ul class="asset-list">
+                <li><a class="asset-link" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-macOS.dmg"><span>macOS: universal, notarized (.dmg)</span><span class="download-action">Download</span></a></li>
+                <li><a class="asset-link" href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Windows-Setup.exe"><span>Windows 10/11 installer (.exe)</span><span class="download-action">Download</span></a></li>
+              </ul>
+            </div>
+            <div class="asset-group">
+              <h4>Linux</h4>
+              <ul class="asset-list">
+              <li class="asset-row"><span>AppImage</span><span class="arch"><a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-x86_64.AppImage">x64</a><a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-arm64.AppImage">arm64</a></span></li>
+              <li class="asset-row"><span>Debian / Ubuntu (.deb)</span><span class="arch"><a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-amd64.deb">x64</a><a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-arm64.deb">arm64</a></span></li>
+              <li class="asset-row"><span>Fedora / RHEL (.rpm)</span><span class="arch"><a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-x86_64.rpm">x64</a><a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-aarch64.rpm">arm64</a></span></li>
+              </ul>
+            </div>
+            <div class="release-footer">
+              <a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest" rel="noopener">All files &amp; release notes</a> · <a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/SHA256SUMS.txt">SHA-256 checksums</a>
+            </div>
+          </article>
+        </div>
+        <div class="notes">
+          <h3>What&#x27;s new in 3.4.0</h3>
+          <ul>
+          <li>When you change the default reminder time, choose where it applies: events still on the old default, all events, or only new events.</li>
+          <li>Holidays get their own reminder time instead of a fixed 09:00.</li>
+          <li>If you live outside Iran, the time picker shows Tehran time next to your device time.</li>
+          <li>Fixed reminders firing twice after being moved later on the same day.</li>
           </ul>
-          <div class="release-footer">
-            <a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest" target="_blank" rel="noopener noreferrer">
-              View the latest release on GitHub &rarr;
-            </a>
-          </div>
-        </article>
-      </div>
-
-      <div class="release-notes-box">
-        <h3>What's New in v3.3.0</h3>
-        <ul>
-          <li>A redesigned desktop &amp; iPad experience: dashboard home, full month calendar, two-pane settings, and an event view that fits without scrolling</li>
-          <li>Birthdays shown as an illuminated Persian panel — age in a shamseh, zodiac in a rosette, Zoroastrian sign in a toranj</li>
-          <li>Native desktop windows on Windows and macOS, remembered window size, and keyboard shortcuts</li>
-          <li>Right-to-left reminder notifications styled for each OS, with the date and an "Open" action</li>
-        </ul>
+          <p style="margin:12px 0 0;font-size:.92rem">Version 3.3 brought a redesigned desktop &amp; iPad layout, an illuminated birthday panel, native desktop windows with keyboard shortcuts, and right-to-left desktop notifications.</p>
+        </div>
       </div>
     </section>
 
-    <section class="grid">
-      <article class="card">
-        <h2>Privacy Policy</h2>
-        <p>Review how Yadavar stores local data, handles optional backups, and uses third-party services.</p>
-        <a href="./privacy.html">Open privacy policy</a>
-      </article>
-      <article class="card">
-        <h2>Support</h2>
-        <p>Get help, learn what details to include, and find answers to common questions.</p>
-        <a href="./support.html">Open support page</a>
-      </article>
-      <article class="card">
-        <h2>Issues</h2>
-        <p>Report bugs, request improvements, or ask a support question through GitHub Issues.</p>
-        <a href="https://github.com/shahabahreini/yadavar-privacy/issues">Open issues</a>
-      </article>
+    <section class="section" id="help" aria-labelledby="help-h">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Help</p>
+          <h2 id="help-h">Privacy, support &amp; issues</h2>
+        </div>
+        <div class="grid3">
+        <article class="card">
+          <h3>Privacy Policy</h3>
+          <p>How Yadavar stores data on your device, handles optional backups and talks to third-party services.</p>
+          <a href="./privacy.html">Read the privacy policy <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="card">
+          <h3>Support &amp; FAQ</h3>
+          <p>Answers about reminders, time zones, backups and Google Drive, and what to include in a report.</p>
+          <a href="./support.html">Get support <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="card">
+          <h3>GitHub Issues</h3>
+          <p>Report a bug, request a feature or ask a question in public.</p>
+          <a href="https://github.com/shahabahreini/yadavar-privacy/issues">Open issues <span aria-hidden="true">→</span></a>
+        </article>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="wrap">
-      Product website: <a href="https://yadavar-web.shahabahreini.workers.dev/">yadavar-web.shahabahreini.workers.dev</a>
-      <br />
-      Contact: <a href="mailto:shahabahreini@hotmail.com">shahabahreini@hotmail.com</a>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="./"><img src="./assets/img/logo-128.webp" width="36" height="36" alt="" loading="lazy" /> <span>Yadavar</span></a>
+          <p>A free, private Persian (Shamsi) calendar and reminder app for birthdays, anniversaries and holidays.</p>
+          <p><a href="mailto:shahabahreini@hotmail.com">shahabahreini@hotmail.com</a></p>
+        </div>
+        <nav aria-label="Product">
+          <h2>Product</h2>
+          <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#download">Download</a></li>
+          <li><a href="https://yadavar-web.shahabahreini.workers.dev/">Product website</a></li>
+          <li><a href="https://github.com/shahabahreini/yadavar-privacy/releases/latest">Release notes</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Help">
+          <h2>Help</h2>
+          <ul>
+          <li><a href="./support.html">Support &amp; FAQ</a></li>
+          <li><a href="./privacy.html">Privacy Policy</a></li>
+          <li><a href="https://github.com/shahabahreini/yadavar-privacy/issues/new?template=bug_report.md">Report a bug</a></li>
+          <li><a href="mailto:shahabahreini@hotmail.com">Email</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="copyright">© 2026 Shahab Bahreini Jangjoo. Yadavar is made with care in Persian. · <a href="./llms.txt">Plain-text summary for AI assistants</a></div>
     </div>
   </footer>
 </body>
-
 </html>

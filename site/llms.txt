@@ -1,0 +1,30 @@
+# Yadavar (یادآور)
+
+> Yadavar is a free, privacy-first Persian (Shamsi / Jalali / Solar Hijri) calendar and event reminder app for Android, iPhone & iPad, macOS, Windows and Linux. It reminds users of birthdays, anniversaries, memorials, Iranian holidays, appointments, payments and daily routines. Data stays on the device: no account, no ads, no tracking. Made by Shahab Bahreini Jangjoo.
+
+Key facts:
+- Current version: 3.4.0 (released 2026-12-02)
+- Price: free, no ads
+- App UI language: Persian (Farsi), right-to-left; this site is in English and Persian
+- Privacy: events are stored locally; optional encrypted (AES-256-GCM) backups to a file or the user's own Google Drive app folder (`drive.appdata` scope only)
+- Reminders follow Tehran time by default, or the device clock (for users outside Iran)
+- Official stores: Google Play (com.yadavar.app) and Apple App Store (id6786910689)
+
+## Docs
+
+- [Overview & features](https://shahabahreini.github.io/yadavar-privacy/index.md): what Yadavar does, features, platforms and download links
+- [Privacy policy](https://shahabahreini.github.io/yadavar-privacy/privacy.md): what data is handled and how; no servers, no tracking
+- [Support & FAQ](https://shahabahreini.github.io/yadavar-privacy/support.md): reminders, Tehran time, backups, Google Drive, deleting data
+- [Full context](https://shahabahreini.github.io/yadavar-privacy/llms-full.txt): everything above in one file, in English and Persian
+
+## Download
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.yadavar.app)
+- [App Store](https://apps.apple.com/us/app/yadavar/id6786910689)
+- [Desktop & APK downloads (latest GitHub release)](https://github.com/shahabahreini/yadavar-privacy/releases/latest)
+
+## Optional
+
+- [Persian home page](https://shahabahreini.github.io/yadavar-privacy/fa/)
+- [Product website (Persian)](https://yadavar-web.shahabahreini.workers.dev/)
+- [GitHub issues](https://github.com/shahabahreini/yadavar-privacy/issues)
