@@ -2,6 +2,21 @@
 
 Notable public-support and app-documentation updates for Yadavar.
 
+## 3.5.0 - December 2026
+
+### App
+
+- Weekly, monthly and seasonal events now remind you on every occurrence. On Android and iOS they used to remind only on their first date.
+- Weekly events: pick the days of the week (for example Saturday and Tuesday).
+- New repeats: every few weeks, months, years or days, and «آخرین روز ماه» (the last day of every month) for bills and payments.
+- Under the repeat options, a plain sentence says when the reminder will come. Each repeat type has its own detail page (this week's days, the next dates, the four seasons).
+- A new time picker, everywhere in the app: an hour grid, quick minutes and an exact-minute field.
+- Each category has its own color in the calendar, with a small legend under the month.
+- Birthday page redesigned: the age next to the countdown, and the zodiac sign as a constellation in a wheel of stars. Zoroastrian signs now match the western sign for every month.
+- Home shows a calm warning if notifications are off or not allowed.
+- Changing the default «days before» reminder asks which events it applies to.
+- Backup and restore are more reliable: a partial backup replaces only its own categories, and a damaged file can't leave the app half-restored.
+
 ## 3.4.0 - December 2026
 
 ### App

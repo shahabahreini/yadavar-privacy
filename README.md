@@ -8,7 +8,7 @@
 
 Birthdays, anniversaries, memorials, Iranian holidays and daily routines. Free, no ads, no account and no tracking.
 
-[![Version](https://img.shields.io/badge/version-3.4.0-c4956a)](https://github.com/shahabahreini/yadavar-privacy/releases/latest)
+[![Version](https://img.shields.io/badge/version-3.5.0-c4956a)](https://github.com/shahabahreini/yadavar-privacy/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Android%20·%20iOS%20·%20macOS%20·%20Windows%20·%20Linux-8fa387)](https://shahabahreini.github.io/yadavar-privacy/#download)
 [![Price](https://img.shields.io/badge/price-free-8ba4b8)](https://shahabahreini.github.io/yadavar-privacy/)
 [![Privacy](https://img.shields.io/badge/tracking-none-9e8aae)](https://shahabahreini.github.io/yadavar-privacy/privacy.html)
@@ -40,7 +40,7 @@ Desktop links always point at the newest release. Checksums: [SHA256SUMS.txt](ht
 - **Shamsi calendar** with optional Gregorian dates and Iranian holidays
 - **Birthdays** with exact age, zodiac, Chinese zodiac, birthstone and Zoroastrian sign
 - **Anniversaries & memorials** with Persian ordinals and year/month countdowns
-- **Flexible reminders**: several alerts per event, daily reminders up to 4×/day, Tehran time or device clock
+- **Flexible reminders**: several alerts per event; repeat weekly on chosen days, monthly (or on the last day), seasonally, yearly or every N days; daily reminders up to 4×/day; Tehran time or device clock
 - **Categories & private mode**: 10 built-in categories plus your own
 - **Encrypted backups** (AES-256-GCM) to a file or your own Google Drive app folder
 - **Desktop & iPad layout**: sidebar, dashboard, month view, keyboard shortcuts

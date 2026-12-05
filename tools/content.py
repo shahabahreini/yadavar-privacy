@@ -5,10 +5,11 @@ Inline text supports a tiny Markdown subset: **bold**, `code`, [text](url).
 """
 
 SITE = "https://shahabahreini.github.io/yadavar-privacy"
-UPDATED = "2026-12-03"          # sitemap lastmod / dateModified
+UPDATED = "2026-12-05"          # sitemap lastmod / dateModified
 PRIVACY_UPDATED = {"en": "December 3, 2026", "fa": "۱۲ آذر ۱۴۰۵"}
-VERSION = "3.4.0"
-VERSION_DATE = "2026-12-02"
+PRIVACY_DATE = "2026-12-03"      # machine-readable date of PRIVACY_UPDATED
+VERSION = "3.5.0"
+VERSION_DATE = "2026-12-05"
 
 DEV_NAME = "Shahab Bahreini Jangjoo"
 DEV_NAME_FA = "شهاب بحرینی جنگجو"
@@ -72,7 +73,7 @@ T = {
    ("calendar", "var(--warm)", "Shamsi calendar, Gregorian too", "A full Jalali month view with optional Gregorian dates, holiday markers and a quick jump back to today."),
    ("cake", "var(--rose)", "Birthdays, done properly", "Exact age, zodiac sign, Chinese zodiac animal, birthstone and Zoroastrian sign for every birthday."),
    ("heart", "var(--sage-soft)", "Anniversaries & memorials", "Persian ordinal counts like «۴۱امین سالگرد» and countdowns in years and months."),
-   ("bell", "var(--warm)", "Reminders that fit you", "Several alerts per event, on the day or from 1 day to 2 weeks before, each at its own exact time."),
+   ("bell", "var(--warm)", "Reminders that fit you", "Several alerts per event, from the day itself to 2 weeks before. Repeat weekly on the days you pick, monthly (or on the last day of the month), seasonally, yearly or every few days."),
    ("sun", "var(--firouzeh)", "Daily reminders", "Up to four times a day for routines such as medicine, water or study, with a day-arc view of today."),
    ("clock", "var(--sky)", "Tehran time or local time", "Reminders follow Tehran time by default. If you live abroad, they can follow your device clock instead."),
    ("flag", "var(--plum)", "Iranian holidays, automatically", "Fetch national and religious holidays with one tap, and clear them whenever you like."),
@@ -106,12 +107,12 @@ T = {
   "all_assets": "All files & release notes", "checksums": "SHA-256 checksums",
   "new_h3": "What's new in " + VERSION,
   "new": [
-   "When you change the default reminder time, choose where it applies: events still on the old default, all events, or only new events.",
-   "Holidays get their own reminder time instead of a fixed 09:00.",
-   "If you live outside Iran, the time picker shows Tehran time next to your device time.",
-   "Fixed reminders firing twice after being moved later on the same day.",
+   "Weekly, monthly and seasonal reminders now arrive every time, not only on the first date.",
+   "Pick the days of the week for weekly events, and new repeats: every few weeks, months or days, and «آخرین روز ماه».",
+   "A new time picker, simple and precise to the minute.",
+   "Each category has its own color in the calendar, and the birthday page shows the age and the zodiac sign in a wheel of stars.",
   ],
-  "new_prev": "Version 3.3 brought a redesigned desktop & iPad layout, an illuminated birthday panel, native desktop windows with keyboard shortcuts, and right-to-left desktop notifications.",
+  "new_prev": "Version 3.4 let you choose where a new default reminder time applies, gave holidays their own reminder time, and showed Tehran time next to your device time abroad.",
   "help_eyebrow": "Help", "help_h2": "Privacy, support & issues",
   "cards": [
    ("Privacy Policy", "How Yadavar stores data on your device, handles optional backups and talks to third-party services.", "privacy", "Read the privacy policy"),
@@ -242,7 +243,7 @@ T = {
    ("calendar", "var(--warm)", "تقویم شمسی و میلادی", "نمای کامل ماه شمسی با نمایش اختیاری تاریخ میلادی، تعطیلات و بازگشت سریع به امروز."),
    ("cake", "var(--rose)", "تولدها با همه‌ی جزئیات", "سن دقیق، برج فلکی، حیوان سال چینی، سنگ تولد و نشان زرتشتی برای هر تولد."),
    ("heart", "var(--sage-soft)", "سالگرد و یادبود", "شمارش سالگرد مانند «۴۱امین سالگرد» و شمارش معکوس به سال و ماه."),
-   ("bell", "var(--warm)", "یادآوری‌های انعطاف‌پذیر", "چند هشدار برای هر رویداد: همان روز یا از یک روز تا دو هفته قبل، هر کدام در ساعت دلخواه."),
+   ("bell", "var(--warm)", "یادآوری‌های انعطاف‌پذیر", "چند هشدار برای هر رویداد، از همان روز تا دو هفته قبل؛ تکرار هفتگی در روزهای دلخواه، ماهانه (یا آخرین روز ماه)، فصلی، سالانه یا هر چند روز یک بار."),
    ("sun", "var(--firouzeh)", "یادآور روزانه", "تا چهار بار در روز برای کارهای تکراری مثل دارو، آب یا مطالعه، همراه با نمای کمانی روز."),
    ("clock", "var(--sky)", "ساعت تهران یا ساعت دستگاه", "یادآوری‌ها به‌طور پیش‌فرض با ساعت تهران تنظیم می‌شوند؛ اگر خارج از ایران هستید، ساعت دستگاه را انتخاب کنید."),
    ("flag", "var(--plum)", "مناسبت‌های رسمی خودکار", "تعطیلات و مناسبت‌های ملی و مذهبی ایران را با یک لمس دریافت کنید و هر وقت خواستید پاک کنید."),
@@ -264,7 +265,7 @@ T = {
   },
   "dl_eyebrow": "دریافت یادآور", "dl_h2": "دانلود رایگان یادآور",
   "dl_lead": "از گوگل‌پلی یا اپ‌استور نصب کنید، یا نسخه‌ی امضاشده را مستقیم از گیت‌هاب دانلود کنید.",
-  "mobile": "موبایل و تبلت", "mobile_badge": "نسخه‌ی " + "۳.۴.۰",
+  "mobile": "موبایل و تبلت", "mobile_badge": "نسخه‌ی " + "۳.۵.۰",
   "mobile_p": "گوشی و تبلت اندروید · آیفون و آیپد با iOS 15 به بالا.",
   "store_play": ("GET IT ON", "Google Play"), "store_apple": ("Download on the", "App Store"), "store_apk": ("دانلود مستقیم", "Android APK"),
   "desktop": "دسکتاپ", "desktop_badge": "آخرین نسخه",
@@ -274,14 +275,14 @@ T = {
   "linux_rows": [("AppImage", "appimage"), ("دبیان / اوبونتو (.deb)", "deb"), ("فدورا / RHEL (.rpm)", "rpm")],
   "download": "دانلود",
   "all_assets": "همه‌ی فایل‌ها و یادداشت انتشار", "checksums": "چک‌سام SHA-256",
-  "new_h3": "تازه‌های نسخه‌ی ۳.۴.۰",
+  "new_h3": "تازه‌های نسخه‌ی ۳.۵.۰",
   "new": [
-   "هنگام تغییر ساعت یادآوری پیش‌فرض، انتخاب کنید روی کدام رویدادها اعمال شود: رویدادهایی که ساعت پیش‌فرض دارند، همه‌ی رویدادها یا فقط رویدادهای جدید.",
-   "مناسبت‌ها ساعت یادآوری جداگانه دارند و دیگر به ساعت ثابت ۰۹:۰۰ محدود نیستند.",
-   "اگر خارج از ایران هستید، انتخابگر ساعت، ساعت تهران را کنار ساعت دستگاه نشان می‌دهد.",
-   "رفع ارسال دوباره‌ی یادآوری پس از جابه‌جایی آن به ساعتی دیرتر در همان روز.",
+   "یادآورهای هفتگی، ماهانه و فصلی حالا در هر نوبت یادآوری می‌کنند، نه فقط در تاریخ اول.",
+   "روزهای هفته را برای رویداد هفتگی خودتان انتخاب کنید؛ و تکرارهای تازه: هر چند هفته، ماه یا روز، و «آخرین روز ماه».",
+   "انتخاب ساعت تازه، ساده و دقیق تا همان دقیقه.",
+   "هر دسته در تقویم رنگ خودش را دارد، و صفحه‌ی تولد سن و برج فلکی را در چرخه‌ای از ستاره‌ها نشان می‌دهد.",
   ],
-  "new_prev": "نسخه‌ی ۳.۳ طراحی تازه‌ی دسکتاپ و آیپد، پنل نگارین تولد، پنجره‌ی بومی دسکتاپ با میان‌برهای صفحه‌کلید و اعلان‌های راست‌به‌چپ دسکتاپ را به همراه داشت.",
+  "new_prev": "نسخه‌ی ۳.۴ امکان انتخاب دامنه‌ی تغییر ساعت یادآوری پیش‌فرض، ساعت جداگانه برای مناسبت‌ها و نمایش ساعت تهران کنار ساعت دستگاه را به همراه داشت.",
   "help_eyebrow": "راهنما", "help_h2": "حریم خصوصی، پشتیبانی و گزارش مشکل",
   "cards": [
    ("حریم خصوصی", "یادآور چگونه داده‌ها را روی دستگاه شما نگه می‌دارد، پشتیبان‌گیری اختیاری را مدیریت می‌کند و با سرویس‌های دیگر ارتباط می‌گیرد.", "privacy", "خواندن سیاست حریم خصوصی"),

@@ -3,7 +3,7 @@
 > Yadavar is a free, privacy-first Persian (Shamsi / Jalali / Solar Hijri) calendar and event reminder app for Android, iPhone & iPad, macOS, Windows and Linux. It reminds users of birthdays, anniversaries, memorials, Iranian holidays, appointments, payments and daily routines. Data stays on the device: no account, no ads, no tracking. Made by Shahab Bahreini Jangjoo.
 
 Key facts:
-- Current version: 3.4.0 (released 2026-12-02)
+- Current version: 3.5.0 (released 2026-12-05)
 - Price: free, no ads
 - App UI language: Persian (Farsi), right-to-left; this site is in English and Persian
 - Privacy: events are stored locally; optional encrypted (AES-256-GCM) backups to a file or the user's own Google Drive app folder (`drive.appdata` scope only)

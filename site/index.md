@@ -4,7 +4,7 @@
 
 - Canonical page: https://shahabahreini.github.io/yadavar-privacy/
 - Persian page: https://shahabahreini.github.io/yadavar-privacy/fa/
-- Current version: 3.4.0 (2026-12-02)
+- Current version: 3.5.0 (2026-12-05)
 - Developer: Shahab Bahreini Jangjoo (shahabahreini@hotmail.com)
 - Price: Free, no ads
 - Platforms: Android, iOS 15+ / iPadOS, macOS (universal), Windows 10/11, Linux (x64 & arm64)
@@ -34,7 +34,7 @@ Android phones and tablets, iPhone and iPad (iOS 15 or later), macOS, Windows an
 - **Shamsi calendar, Gregorian too**: A full Jalali month view with optional Gregorian dates, holiday markers and a quick jump back to today.
 - **Birthdays, done properly**: Exact age, zodiac sign, Chinese zodiac animal, birthstone and Zoroastrian sign for every birthday.
 - **Anniversaries & memorials**: Persian ordinal counts like «۴۱امین سالگرد» and countdowns in years and months.
-- **Reminders that fit you**: Several alerts per event, on the day or from 1 day to 2 weeks before, each at its own exact time.
+- **Reminders that fit you**: Several alerts per event, from the day itself to 2 weeks before. Repeat weekly on the days you pick, monthly (or on the last day of the month), seasonally, yearly or every few days.
 - **Daily reminders**: Up to four times a day for routines such as medicine, water or study, with a day-arc view of today.
 - **Tehran time or local time**: Reminders follow Tehran time by default. If you live abroad, they can follow your device clock instead.
 - **Iranian holidays, automatically**: Fetch national and religious holidays with one tap, and clear them whenever you like.
@@ -56,14 +56,14 @@ Android phones and tablets, iPhone and iPad (iOS 15 or later), macOS, Windows an
 - Fedora/RHEL (.rpm): x64 https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-x86_64.rpm · arm64 https://github.com/shahabahreini/yadavar-privacy/releases/latest/download/Yadavar-Linux-aarch64.rpm
 - All files and release notes: https://github.com/shahabahreini/yadavar-privacy/releases/latest
 
-## What's new in 3.4.0
+## What's new in 3.5.0
 
-- When you change the default reminder time, choose where it applies: events still on the old default, all events, or only new events.
-- Holidays get their own reminder time instead of a fixed 09:00.
-- If you live outside Iran, the time picker shows Tehran time next to your device time.
-- Fixed reminders firing twice after being moved later on the same day.
+- Weekly, monthly and seasonal reminders now arrive every time, not only on the first date.
+- Pick the days of the week for weekly events, and new repeats: every few weeks, months or days, and «آخرین روز ماه».
+- A new time picker, simple and precise to the minute.
+- Each category has its own color in the calendar, and the birthday page shows the age and the zodiac sign in a wheel of stars.
 
-Version 3.3 brought a redesigned desktop & iPad layout, an illuminated birthday panel, native desktop windows with keyboard shortcuts, and right-to-left desktop notifications.
+Version 3.4 let you choose where a new default reminder time applies, gave holidays their own reminder time, and showed Tehran time next to your device time abroad.
 
 ## More
 

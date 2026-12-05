@@ -496,7 +496,7 @@ def page_privacy(lang):
 {breadcrumb(lang, t['pp_h1'])}
       <p class="eyebrow" style="margin-top:18px">{esc(t['pp_eyebrow'])}</p>
       <h1>{esc(t['pp_h1'])}</h1>
-      <p>{esc(t['pp_updated'])}: <time datetime="{UPDATED}">{esc(PRIVACY_UPDATED[lang])}</time></p>
+      <p>{esc(t['pp_updated'])}: <time datetime="{PRIVACY_DATE}">{esc(PRIVACY_UPDATED[lang])}</time></p>
       <ul class="toc">
 {toc}
       </ul>
